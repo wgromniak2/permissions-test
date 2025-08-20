@@ -1,2 +1,3 @@
 # permissions-test
 
+test
